@@ -1,6 +1,6 @@
 export const environment = {
-    HOST: 'http://192.168.0.2',
+    HOST: 'http://localhost',
     PORT: 8000,
-    WS_HOST: 'ws://192.168.0.2',
+    WS_HOST: 'ws://localhost',
     WS_PORT: 8000,
 };

@@ -44,7 +44,6 @@ async def logout(response: Response):
     response.delete_cookie(
         key="user_token",
         path="/",
-        domain="192.168.0.2",
         httponly=True,
         secure=False,
         samesite="lax",
